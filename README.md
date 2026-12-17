@@ -12,18 +12,29 @@ Dataset
 
 # Methods
 1 Data loading, cleaning, and preprocessing
+
 2 Exploratory data analysis and visualization
+
 3 Seasonal temperature analysis and statistical tests
+
 4 Pearson correlation analysis
+
 5 K-Means clustering to identify weather patterns
-6 Next-day temperature prediction using:
+
+6 Next-day temperature prediction using
+
 7 Simple Linear Regression
+
 8 Multiple Linear Regression
+
 9 Ridge Regression
+
 10 Lasso Regression
+
 11 Model evaluation using MAE, RMSE, and R²
 
 The prediction target is the following day's average temperature (T2M). The models use current-day weather observations and calendar-based features.
+
 # Model Results
 Model                             MAE (°C)   RMSE (°C)       R²
 Ridge Regression                 0.5914      0.7944         0.9582 
